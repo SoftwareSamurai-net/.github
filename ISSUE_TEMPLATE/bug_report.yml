@@ -1,0 +1,63 @@
+name: Bug report
+description: Something behaves differently from how it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anything security-relevant should go to work@softwaresamurai.net instead —
+        see the security policy. Please don't file it here.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+      placeholder: |
+        I picked Force Field at rank 3 and the cost showed as 6 Hero Points.
+        Per the book it should be 3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: The steps you took. A short exact sequence beats a long description.
+      placeholder: |
+        1. Go to /build
+        2. Step 3, add Force Field
+        3. Set rank to 3
+        4. Look at the running total
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Book and printing
+      description: >-
+        For the game tools — which rulebook and which printing you're working from.
+        Rules move between editions, so a report without this can't be checked.
+      placeholder: Prowlers & Paragons Ultimate Edition, 2nd printing, p.84
+    validations:
+      required: false
+
+  - type: input
+    id: where
+    attributes:
+      label: Where you hit it
+      description: URL, or version and OS for anything that isn't the website.
+      placeholder: superheroes.softwaresamurai.net/build — Firefox 141, Windows 11
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: >-
+        Screenshots, console errors, a saved character that triggers it. Drag files
+        straight in.
+    validations:
+      required: false

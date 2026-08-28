@@ -1,0 +1,13 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/SoftwareSamurai-net/.github/blob/main/SECURITY.md
+    about: Don't file these publicly — email work@softwaresamurai.net instead.
+  - name: Question about a rule
+    url: https://softwaresamurai.net
+    about: >-
+      These tools implement other people's games and can't answer what a rule
+      ought to say. If the tool disagrees with your book, that's a bug — file one.
+  - name: Anything else
+    url: mailto:work@softwaresamurai.net
+    about: Work enquiries, or anything that doesn't fit an issue.

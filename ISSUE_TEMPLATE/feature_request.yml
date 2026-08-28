@@ -1,0 +1,47 @@
+name: Feature request
+description: Something that doesn't exist yet and should
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's the problem
+      description: >-
+        What you're trying to do and where it currently falls down. Lead with the
+        problem rather than the solution — there may be a better fix than the one
+        you have in mind.
+      placeholder: |
+        When I build a character I have to keep the book open at the Gear chapter
+        anyway, because the tool doesn't show the Gear Limit next to the running
+        total.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you'd like instead
+      description: If you have something specific in mind, describe it.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you've tried or considered
+      description: >-
+        Workarounds you're using now, or approaches you thought about and rejected.
+        Saves covering the same ground twice.
+    validations:
+      required: false
+
+  - type: input
+    id: source
+    attributes:
+      label: Book and printing
+      description: >-
+        For the game tools — if this is about a specific rule, which book and
+        printing.
+      placeholder: Prowlers & Paragons Ultimate Edition, Ch.6 Equipment
+    validations:
+      required: false
